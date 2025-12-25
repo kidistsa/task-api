@@ -1,0 +1,28 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*pyo 
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Database
+*.db 
+*.sqlite3
+
+# Environment variables
+.env 
+.env.local 
+
+#IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#Docker
+.DS_Store
+Thumbs.db
